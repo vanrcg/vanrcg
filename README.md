@@ -1,7 +1,12 @@
-# Van
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Van — Design-Engineered Full-Stack Developer and Agentic Workflow Builder powered by Gemini Hydrogen and Gemini Neon" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-**Design-engineered full-stack developer and agentic workflow builder.**  
-I bridge Swiss-minimalist visual design systems with pragmatic software engineering—using spec-first alignment and custom multi-agent pipelines to ship production applications with strict code and UI discipline.
+<br />
+
+I bridge Swiss-minimalist visual design systems with pragmatic software engineering—using spec-first alignment and custom multi-agent pipelines powered by **Gemini Hydrogen** and **Gemini Neon** to ship production applications with strict code and UI discipline.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vanrcg.tech-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://vanrcg.tech)
 [![Email](https://img.shields.io/badge/Email-markyvan24%40gmail.com-006837?style=flat-square&logo=gmail&logoColor=white)](mailto:markyvan24@gmail.com)
@@ -16,24 +21,22 @@ I bridge Swiss-minimalist visual design systems with pragmatic software engineer
 | :--- | :--- | :--- |
 | **KJE Store Management & E-Kiosk** | Multi-app retail POS, shift Z-reading audits, inventory control, B2B charge invoicing & Credit PINs, regional truck logistics, and e-commerce storefront | `Next.js 15`, `TypeScript`, `Prisma`, `PostgreSQL`, `Turborepo`, `HitPay` / `Xendit` / `PayMongo`, `Cloudflare R2`, `Heroku` |
 | **vanPf** | Monochromatic Swiss-minimalist engineering portfolio powered by a custom zero-dependency WebGL2 topographic contour shader | `TypeScript`, `React`, `WebGL2`, `GLSL`, `Tailwind CSS` |
-| **Autonomous Agent Pipeline & Second Brain** | Custom multi-agent finalizer CLI, anti-AI-slop UI linter, lifecycle hooks, and structured PARA/ADR engineering memory | `Node.js`, `Antigravity IDE`, `Cursor IDE`, `MCP`, `Obsidian` |
+| **Autonomous Agent Pipeline & Second Brain** | Custom multi-agent finalizer CLI, anti-AI-slop UI linter, lifecycle hooks, and structured PARA/ADR engineering memory | `Gemini Hydrogen`, `Gemini Neon`, `Node.js`, `Antigravity IDE`, `MCP`, `Obsidian` |
 <!-- | **Roots2Restaurant** | B2B agricultural marketplace with real-time order-in-chat, atomic stock deduction, POS checkout, and AI kitchen assistant | `Next.js`, `TypeScript`, `Supabase`, `PayMongo`, `Gemini API` |-->
 
 ---
 
 ## How I Build with Agents
 
-```mermaid
-%%{init: {'flowchart': {'padding': 18, 'nodeSpacing': 28, 'rankSpacing': 38}}}%%
-flowchart LR
-    A["1. Investigate<br/>Read & Map"] --> B["2. Align<br/>ADRs & Spec"]
-    B --> C["3. Build<br/>Subagents"]
-    C --> D["4. Review<br/>Type & UI Gates"]
-    D --> E["5. Ship<br/>Commit & Log"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg" />
+  <img alt="5-stage autonomous agent pipeline orchestrated by Gemini Hydrogen and Gemini Neon: Investigate, Align, Build, Review, Ship" src="./assets/pipeline-dark.svg" width="100%" />
+</picture>
 
+- **Gemini-First Orchestration**: Runs **Gemini Hydrogen** and **Gemini Neon** as primary reasoning, coding, and review models across Antigravity IDE and MCP toolchains.
 - **Spec-First Alignment**: Resolve branching architectural and UX decisions interactively before writing code, documenting trade-offs as Architecture Decision Records (ADRs).
-- **Multi-Agent Orchestration**: Run a 5-stage pipeline (`Investigate -> Build -> Review -> Commit -> Log`) with scoped subagent roles, isolated git branch execution, and self-healing retry loops.
+- **Multi-Agent Execution**: Run a 5-stage pipeline (`Investigate -> Align -> Build -> Review -> Ship`) with scoped subagent roles, isolated git branch execution, and self-healing retry loops.
 - **Enforced Quality & Design Gates**: Pair pragmatic YAGNI engineering with automated anti-AI-slop UI linting, modular component ceilings, and native zero-dependency solutions where libraries add bloat.
 - **Persistent Second Brain**: Maintain an Obsidian knowledge base (PARA + MOC) wired to MCP and automated session logging so specs, runbooks, and patterns carry across projects.
 
@@ -64,9 +67,11 @@ flowchart LR
 ![PayMongo](https://img.shields.io/badge/PayMongo-006837?style=flat-square)
 
 **Agentic, Knowledge & Design**  
+![Gemini Hydrogen](https://img.shields.io/badge/Gemini_Hydrogen-006837?style=flat-square&logo=googlegemini&logoColor=white)
+![Gemini Neon](https://img.shields.io/badge/Gemini_Neon-006837?style=flat-square&logo=googlegemini&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-334155?style=flat-square&logo=googlegemini&logoColor=white)
 ![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-334155?style=flat-square)
 ![Cursor IDE](https://img.shields.io/badge/Cursor_IDE-334155?style=flat-square)
-![Gemini API](https://img.shields.io/badge/Gemini_API-334155?style=flat-square&logo=googlegemini&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP_Servers-334155?style=flat-square)
 ![Obsidian](https://img.shields.io/badge/Obsidian-334155?style=flat-square&logo=obsidian&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-334155?style=flat-square&logo=figma&logoColor=white)
