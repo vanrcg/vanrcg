@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 68" width="880" height="68" role="img" aria-label="Open to engineering roles and collaborations - PH UTC+8 - vanrcg.tech">
+  <defs>
+    <clipPath id="footClip">
+      <rect x="0.5" y="0.5" width="879" height="67" rx="10" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .wave-a {
+        fill: none;
+        stroke: #CBD5E1;
+        stroke-width: 1.1;
+        animation: drift 14s ease-in-out infinite alternate;
+      }
+      .wave-accent {
+        fill: none;
+        stroke: #006837;
+        stroke-width: 1.4;
+        opacity: 0.7;
+        stroke-dasharray: 150 760;
+        animation: sweep 8s linear infinite;
+      }
+      .dot {
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+      @keyframes drift {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(-4px); }
+      }
+      @keyframes sweep {
+        0% { stroke-dashoffset: 910; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wave-a, .wave-accent, .dot { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="880" height="68" fill="#F8FAFC" />
+    <path class="wave-a" d="M -20 52 C 180 28, 340 66, 540 42 C 700 24, 790 56, 900 38" />
+    <path class="wave-a" d="M -20 62 C 190 40, 360 72, 560 52 C 720 36, 810 64, 900 48" opacity="0.6" />
+    <path class="wave-accent" d="M -20 52 C 180 28, 340 66, 540 42 C 700 24, 790 56, 900 38" />
+
+    <circle class="dot" cx="28" cy="34" r="3.5" fill="#006837" />
+    <text x="42" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#475569">OPEN TO ENGINEERING ROLES &amp; COLLABORATIONS · <tspan fill="#0F172A">PH (UTC+8)</tspan></text>
+    <text x="854" y="38" class="mono" font-size="11" font-weight="700" letter-spacing="1.0" fill="#006837" text-anchor="end">VANRCG.TECH</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="67" rx="10" fill="none" stroke="#E2E8F0" stroke-width="1" />
+</svg>
