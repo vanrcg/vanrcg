@@ -78,8 +78,12 @@ flowchart LR
 ## GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=vanrcg&show_icons=true&hide_border=true&bg_color=00000000&title_color=006837&icon_color=006837&text_color=64748B&ring_color=006837" height="165" alt="vanrcg GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanrcg&layout=compact&hide_border=true&bg_color=00000000&title_color=006837&text_color=64748B" height="165" alt="vanrcg top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vanrcg&theme=transparent" height="165" alt="vanrcg GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=vanrcg&hide_border=true&background=00000000&ring=006837&fire=006837&currStreakLabel=006837&sideLabels=64748B&currStreakNum=64748B&sideNums=64748B&dates=64748B&stroke=64748B" height="165" alt="vanrcg GitHub contribution streak" />
+</p>
+
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vanrcg&theme=transparent" width="700" alt="vanrcg GitHub contribution activity graph" />
 </p>
 
 ---
