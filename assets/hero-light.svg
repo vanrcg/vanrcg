@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="Van - Design-Engineered Full-Stack Developer and Agentic Workflow Builder powered by Gemini Hydrogen and Gemini Neon">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="879" height="219" rx="12" />
+    </clipPath>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#E2E8F0" opacity="0.65" />
+    </pattern>
+    <linearGradient id="accentFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#006837" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#006837" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#006837" stop-opacity="0.15" />
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      .contour-slow {
+        fill: none;
+        stroke: #CBD5E1;
+        stroke-width: 1.15;
+        animation: driftA 16s ease-in-out infinite alternate;
+      }
+      .contour-mid {
+        fill: none;
+        stroke: #94A3B8;
+        stroke-width: 1.1;
+        opacity: 0.72;
+        animation: driftB 13s ease-in-out infinite alternate;
+      }
+      .contour-accent {
+        fill: none;
+        stroke: url(#accentFade);
+        stroke-width: 1.6;
+        stroke-dasharray: 220 520;
+        animation: traceFlow 9s linear infinite;
+      }
+      .contour-accent-2 {
+        fill: none;
+        stroke: #006837;
+        stroke-width: 1.15;
+        opacity: 0.45;
+        stroke-dasharray: 120 620;
+        animation: traceFlow 13s linear infinite reverse;
+      }
+      .pulse-dot {
+        animation: dotBreath 2.4s ease-in-out infinite;
+      }
+      .pulse-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ringExpand 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+      }
+      .caret {
+        animation: blink 1.15s steps(1, end) infinite;
+      }
+
+      @keyframes driftA {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(-6px); }
+      }
+      @keyframes driftB {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(6px); }
+      }
+      @keyframes traceFlow {
+        0% { stroke-dashoffset: 740; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes dotBreath {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.55; }
+      }
+      @keyframes ringExpand {
+        0% { transform: scale(1); opacity: 0.65; }
+        100% { transform: scale(2.8); opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .contour-slow, .contour-mid, .contour-accent, .contour-accent-2, .pulse-dot, .pulse-ring, .caret {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="880" height="220" fill="#F8FAFC" />
+    <rect x="0" y="0" width="880" height="220" fill="url(#dotGrid)" />
+
+    <!-- Swiss Topographic Contour Field (vanPf echo) -->
+    <g transform="translate(0, 0)">
+      <path class="contour-slow" d="M 430 -10 C 510 35, 555 20, 625 62 C 695 104, 755 72, 895 112" />
+      <path class="contour-slow" d="M 465 -12 C 545 45, 585 45, 650 86 C 715 127, 775 96, 895 142" />
+      <path class="contour-mid"  d="M 498 -10 C 570 62, 608 72, 672 112 C 736 152, 795 125, 895 170" />
+      <path class="contour-slow" d="M 535 -8  C 605 78, 635 98, 700 138 C 765 178, 818 154, 895 198" />
+      <path class="contour-mid"  d="M 580 -8  C 645 92, 672 122, 735 162 C 798 202, 842 182, 895 224" />
+      <path class="contour-slow" d="M 635 -10 C 692 98, 720 144, 780 184 C 825 214, 860 205, 895 232" />
+
+      <!-- Animated Emerald Ridge Pulses -->
+      <path class="contour-accent"   d="M 465 -12 C 545 45, 585 45, 650 86 C 715 127, 775 96, 895 142" />
+      <path class="contour-accent-2" d="M 535 -8  C 605 78, 635 98, 700 138 C 765 178, 818 154, 895 198" />
+    </g>
+
+    <!-- Left Architectural Hairline Accent -->
+    <rect x="28" y="28" width="3" height="164" rx="1.5" fill="#006837" />
+
+    <!-- Top Status Row -->
+    <g transform="translate(46, 36)">
+      <circle class="pulse-ring" cx="5" cy="5" r="4" fill="none" stroke="#006837" stroke-width="1.2" />
+      <circle class="pulse-dot" cx="5" cy="5" r="3.5" fill="#006837" />
+      <text x="18" y="9" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="#006837">ACTIVE · SHIPPING SYSTEMS</text>
+      <text x="720" y="9" class="mono" font-size="10.5" letter-spacing="1.2" fill="#64748B" text-anchor="end">VANRCG // 2026</text>
+    </g>
+
+    <!-- Primary Swiss Wordmark -->
+    <g transform="translate(46, 108)">
+      <text x="0" y="0" class="sans" font-size="52" font-weight="800" letter-spacing="-1.8" fill="#0F172A">VAN<tspan fill="#006837">.</tspan></text>
+      <rect class="caret" x="122" y="-36" width="3" height="36" rx="1" fill="#006837" opacity="0.85" />
+    </g>
+
+    <!-- Subtitle -->
+    <text x="46" y="138" class="sans" font-size="15.5" font-weight="500" fill="#475569">Design-Engineered Full-Stack Developer &amp; Agentic Workflow Builder</text>
+
+    <!-- Bottom Telemetry Pills -->
+    <g transform="translate(46, 158)">
+      <!-- Pill 1: Primary Agent Models -->
+      <rect x="0" y="0" width="348" height="30" rx="6" fill="rgba(0,104,55,0.08)" stroke="rgba(0,104,55,0.32)" stroke-width="1" />
+      <text x="12" y="19" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#006837">PRIMARY AGENTS</text>
+      <line x1="120" y1="7" x2="120" y2="23" stroke="rgba(0,104,55,0.32)" stroke-width="1" />
+      <text x="131" y="19" class="mono" font-size="11" font-weight="600" fill="#0F172A">Gemini Hydrogen · Gemini Neon</text>
+
+      <!-- Pill 2: Core Stack -->
+      <rect x="360" y="0" width="246" height="30" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="372" y="19" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#64748B">SWISS UI · NEXT.JS 15 · WEBGL2</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="879" height="219" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1" />
+</svg>
