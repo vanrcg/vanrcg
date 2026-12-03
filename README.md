@@ -10,6 +10,7 @@ I bridge Swiss-minimalist visual design systems with pragmatic software engineer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vanrcg.tech-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://vanrcg.tech)
 [![Email](https://img.shields.io/badge/Email-markyvan24%40gmail.com-006837?style=flat-square&logo=gmail&logoColor=white)](mailto:markyvan24@gmail.com)
+![Location](https://img.shields.io/badge/PH_·_UTC%2B8-Open_to_Roles-1E293B?style=flat-square)
 
 > **Currently Building:** Multi-app retail POS, B2B receivables, and e-commerce systems (`Next.js 15` + `Prisma` + `PostgreSQL`) alongside autonomous agentic tooling.
 
@@ -17,12 +18,31 @@ I bridge Swiss-minimalist visual design systems with pragmatic software engineer
 
 ## Selected Systems
 
-| System | Scope | Core Stack |
-| :--- | :--- | :--- |
-| **KJE Store Management & E-Kiosk** | Multi-app retail POS, shift Z-reading audits, inventory control, B2B charge invoicing & Credit PINs, regional truck logistics, and e-commerce storefront | `Next.js 15`, `TypeScript`, `Prisma`, `PostgreSQL`, `Turborepo`, `HitPay` / `Xendit` / `PayMongo`, `Cloudflare R2`, `Heroku` |
-| **vanPf** | Monochromatic Swiss-minimalist engineering portfolio powered by a custom zero-dependency WebGL2 topographic contour shader | `TypeScript`, `React`, `WebGL2`, `GLSL`, `Tailwind CSS` |
-| **Autonomous Agent Pipeline & Second Brain** | Custom multi-agent finalizer CLI, anti-AI-slop UI linter, lifecycle hooks, and structured PARA/ADR engineering memory | `Gemini Hydrogen`, `Gemini Neon`, `Node.js`, `Antigravity IDE`, `MCP`, `Obsidian` |
-<!-- | **Roots2Restaurant** | B2B agricultural marketplace with real-time order-in-chat, atomic stock deduction, POS checkout, and AI kitchen assistant | `Next.js`, `TypeScript`, `Supabase`, `PayMongo`, `Gemini API` |-->
+| System | Status | Scope | Core Stack |
+| :--- | :--- | :--- | :--- |
+| **KJE Store Management & E-Kiosk** | `PRIVATE · PROD` | Multi-app retail POS, shift Z-reading audits, inventory control, B2B charge invoicing & Credit PINs, regional truck logistics, and e-commerce storefront | `Next.js 15`, `TypeScript`, `Prisma`, `PostgreSQL`, `Turborepo`, `HitPay` / `Xendit` / `PayMongo`, `Cloudflare R2` |
+| [**vanPf**](https://vanrcg.tech) | `LIVE` | Monochromatic Swiss-minimalist engineering portfolio powered by a custom zero-dependency WebGL2 topographic contour shader | `TypeScript`, `React`, `WebGL2`, `GLSL`, `Tailwind CSS` |
+| **Autonomous Agent Pipeline & Second Brain** | `INTERNAL` | Custom multi-agent finalizer CLI, anti-AI-slop UI linter, lifecycle hooks, and structured PARA/ADR engineering memory | `Gemini Hydrogen`, `Gemini Neon`, `Node.js`, `Antigravity IDE`, `MCP`, `Obsidian` |
+
+<details>
+<summary><strong>Architecture Deep-Dives</strong> — click to inspect system design & engineering highlights</summary>
+
+<br />
+
+- **KJE Store Management & E-Kiosk (`PRIVATE · PROD`)**
+  - **Monorepo Topology**: Turborepo orchestrating the Store POS/Admin app, E-Kiosk storefront, and shared Prisma/PostgreSQL domain packages.
+  - **Financial & Audit Integrity**: Atomic stock deduction, shift Z-reading reconciliation, B2B charge invoicing with per-account Credit PIN verification, and multi-gateway payment webhooks (`HitPay`, `Xendit`, `PayMongo`).
+  - **Operations**: Regional truck dispatch tracking and Cloudflare R2 asset storage.
+
+- **vanPf (`LIVE` → [vanrcg.tech](https://vanrcg.tech))**
+  - **Zero-Dependency Graphics**: Custom GLSL fragment/vertex WebGL2 topographic contour field rendered at 60fps without Three.js overhead.
+  - **Swiss Editorial System**: Strict typographic hierarchy, high-contrast monochrome surfaces, and restrained emerald accents.
+
+- **Autonomous Agent Pipeline & Second Brain (`INTERNAL`)**
+  - **Model Routing**: **Gemini Hydrogen** and **Gemini Neon** driving spec alignment, parallel subagent implementation, and diff review.
+  - **Automated Gates**: Post-build finalizer CLI enforcing TypeScript/build checks, anti-AI-slop UI lint rules, conventional commits, and Obsidian PARA/ADR milestone logging via MCP.
+
+</details>
 
 ---
 
@@ -44,53 +64,41 @@ I bridge Swiss-minimalist visual design systems with pragmatic software engineer
 
 ## Stack & Tooling
 
-**Engineering**  
+**Core Engineering**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js_15-0F172A?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-0F172A?style=flat-square&logo=react&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-0F172A?style=flat-square&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma_ORM-0F172A?style=flat-square&logo=prisma&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=white)
 ![WebGL2](https://img.shields.io/badge/WebGL2_%2F_GLSL-0F172A?style=flat-square&logo=webgl&logoColor=white)
 
-**Infrastructure & Payments**  
+**Agentic & Infrastructure**  
+![Gemini Hydrogen](https://img.shields.io/badge/Gemini_Hydrogen-006837?style=flat-square&logo=googlegemini&logoColor=white)
+![Gemini Neon](https://img.shields.io/badge/Gemini_Neon-006837?style=flat-square&logo=googlegemini&logoColor=white)
+![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-1E293B?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP_Servers-1E293B?style=flat-square)
 ![Turborepo](https://img.shields.io/badge/Turborepo-1E293B?style=flat-square&logo=turborepo&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=white)
 ![Cloudflare R2](https://img.shields.io/badge/Cloudflare_R2-1E293B?style=flat-square&logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-1E293B?style=flat-square&logo=vercel&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-1E293B?style=flat-square&logo=heroku&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=white)
-![HitPay](https://img.shields.io/badge/HitPay-006837?style=flat-square)
-![Xendit](https://img.shields.io/badge/Xendit-006837?style=flat-square)
-![PayMongo](https://img.shields.io/badge/PayMongo-006837?style=flat-square)
-
-**Agentic, Knowledge & Design**  
-![Gemini Hydrogen](https://img.shields.io/badge/Gemini_Hydrogen-006837?style=flat-square&logo=googlegemini&logoColor=white)
-![Gemini Neon](https://img.shields.io/badge/Gemini_Neon-006837?style=flat-square&logo=googlegemini&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-334155?style=flat-square&logo=googlegemini&logoColor=white)
-![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-334155?style=flat-square)
-![Cursor IDE](https://img.shields.io/badge/Cursor_IDE-334155?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP_Servers-334155?style=flat-square)
-![Obsidian](https://img.shields.io/badge/Obsidian-334155?style=flat-square&logo=obsidian&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-334155?style=flat-square&logo=figma&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-334155?style=flat-square)
-![Photoshop](https://img.shields.io/badge/Photoshop-334155?style=flat-square)
+![Obsidian](https://img.shields.io/badge/Obsidian-1E293B?style=flat-square&logo=obsidian&logoColor=white)
 
 ---
 
 ## GitHub Activity
 
-<p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vanrcg&theme=transparent" height="165" alt="vanrcg GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=vanrcg&hide_border=true&background=00000000&ring=006837&fire=006837&currStreakLabel=006837&sideLabels=64748B&currStreakNum=64748B&sideNums=64748B&dates=64748B&stroke=64748B" height="165" alt="vanrcg GitHub contribution streak" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+  <img alt="vanrcg GitHub commit and contribution telemetry" src="./assets/activity-dark.svg" width="100%" />
+</picture>
 
-<p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vanrcg&theme=transparent" width="700" alt="vanrcg GitHub contribution activity graph" />
-</p>
+<br />
 
----
-
-IT student open to engineering roles and collaborations · [Portfolio](https://vanrcg.tech) · [Email](mailto:markyvan24@gmail.com)
+<a href="https://vanrcg.tech">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Open to engineering roles and collaborations · PH (UTC+8) · vanrcg.tech" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
+</a>
