@@ -8,7 +8,7 @@
 
 <br />
 
-Engineering full-stack retail platforms, automated IT workflows, and resilient hardware-to-cloud infrastructure from Albay, Philippines.
+Engineering full-stack retail platforms, automated IT workflows, and resilient hardware-to-cloud infrastructure.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vanrcg.tech-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://vanrcg.tech)
 [![mOrph](https://img.shields.io/badge/mOrph-morph.vanrcg.tech-27272A?style=flat-square&logo=vercel&logoColor=white)](https://morph.vanrcg.tech)
