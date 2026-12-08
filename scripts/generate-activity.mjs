@@ -140,22 +140,26 @@ function renderActivitySvg(metrics, mode) {
   const isDark = mode === "dark";
   const c = isDark
     ? {
-        bg: "#0B1120",
-        cardBg: "#0F172A",
-        border: "#1E293B",
-        grid: "#1E293B",
-        title: "#F8FAFC",
-        muted: "#64748B",
-        accent: "#10B981",
+        bg: "#09090B",
+        cardBg: "#111113",
+        border: "#27272A",
+        ink: "#3F3F46",
+        grid: "#27272A",
+        title: "#FAFAFA",
+        muted: "#A1A1AA",
+        accent: "#FAFAFA",
+        dotOpacity: "0.11",
       }
     : {
         bg: "#F8FAFC",
         cardBg: "#FFFFFF",
         border: "#E2E8F0",
+        ink: "#CBD5E1",
         grid: "#E2E8F0",
         title: "#0F172A",
         muted: "#64748B",
-        accent: "#006837",
+        accent: "#0F172A",
+        dotOpacity: "0.14",
       };
 
   const chartLeft = 42;
@@ -213,9 +217,9 @@ function renderActivitySvg(metrics, mode) {
       const x = 24 + i * (kpiWidth + kpiGap);
       return `
     <g transform="translate(${x}, 54)">
-      <rect x="0" y="0" width="${kpiWidth}" height="62" rx="8" fill="${c.cardBg}" stroke="${c.border}" stroke-width="1" />
-      <text x="14" y="21" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="${c.muted}">${k.label}</text>
-      <text x="14" y="48" class="sans" font-size="22" font-weight="800" letter-spacing="-0.5" fill="${i === 0 ? c.accent : c.title}">${k.value}</text>
+      <rect x="0" y="0" width="${kpiWidth}" height="62" fill="${c.cardBg}" fill-opacity="0.92" stroke="${c.border}" stroke-width="1" />
+      <text x="14" y="21" class="mono" font-size="9.5" font-weight="500" letter-spacing="0.9" fill="${c.muted}">${k.label}</text>
+      <text x="14" y="48" class="sans" font-size="22" font-weight="700" letter-spacing="-0.5" fill="${c.title}">${k.value}</text>
     </g>`;
     })
     .join("");
@@ -224,15 +228,18 @@ function renderActivitySvg(metrics, mode) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="GitHub commit telemetry for ${USERNAME}: ${metrics.totalContributions} contributions in the last 12 months, ${metrics.currentStreak} day current streak, ${metrics.longestStreak} day longest streak">
   <defs>
+    <pattern id="dotGridAct-${mode}" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="${c.title}" fill-opacity="${c.dotOpacity}" />
+    </pattern>
     <clipPath id="actClip">
-      <rect x="0.5" y="0.5" width="879" height="249" rx="12" />
+      <rect x="0.5" y="0.5" width="879" height="249" />
     </clipPath>
     <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="${c.accent}" stop-opacity="${isDark ? "0.28" : "0.18"}" />
+      <stop offset="0%" stop-color="${c.accent}" stop-opacity="${isDark ? "0.18" : "0.12"}" />
       <stop offset="100%" stop-color="${c.accent}" stop-opacity="0" />
     </linearGradient>
     <style>
-      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .sans { font-family: 'Plus Jakarta Sans', 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
 
       .curve-glow {
@@ -261,11 +268,18 @@ function renderActivitySvg(metrics, mode) {
 
   <g clip-path="url(#actClip)">
     <rect x="0" y="0" width="880" height="250" fill="${c.bg}" />
+    <rect x="0" y="0" width="880" height="250" fill="url(#dotGridAct-${mode})" />
+
+    <!-- Corner Crosshairs -->
+    <text x="10" y="16" class="mono" font-size="10" fill="${c.ink}">+</text>
+    <text x="870" y="16" class="mono" font-size="10" fill="${c.ink}" text-anchor="end">+</text>
+    <text x="10" y="242" class="mono" font-size="10" fill="${c.ink}">+</text>
+    <text x="870" y="242" class="mono" font-size="10" fill="${c.ink}" text-anchor="end">+</text>
 
     <!-- Header -->
-    <circle class="live-dot" cx="28" cy="26" r="3.5" fill="${c.accent}" />
-    <text x="40" y="30" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="${c.accent}">COMMIT &amp; CONTRIBUTION TELEMETRY</text>
-    <text x="856" y="30" class="mono" font-size="10" letter-spacing="0.8" fill="${c.muted}" text-anchor="end">SYNCED ${updatedDate} · @${USERNAME.toUpperCase()}</text>
+    <rect class="live-dot" x="24" y="22" width="6" height="6" fill="${c.accent}" />
+    <text x="38" y="29" class="mono" font-size="10.5" font-weight="500" letter-spacing="1.4" fill="${c.title}">// CONTRIBUTION TELEMETRY</text>
+    <text x="856" y="29" class="mono" font-size="10" letter-spacing="0.8" fill="${c.muted}" text-anchor="end">SYNCED ${updatedDate} · @${USERNAME.toUpperCase()}</text>
     <line x1="24" y1="42" x2="856" y2="42" stroke="${c.border}" stroke-width="1" />
 
     <!-- KPI Row -->${kpiMarkup}
@@ -278,7 +292,7 @@ function renderActivitySvg(metrics, mode) {
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="879" height="249" rx="12" fill="none" stroke="${c.border}" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="879" height="249" fill="none" stroke="${c.border}" stroke-width="1" />
 </svg>
 `;
 }
