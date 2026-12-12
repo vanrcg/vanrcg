@@ -24,10 +24,10 @@ BSIT student pairing Computer Systems Servicing expertise with LLM-accelerated d
 
 | # | System | Status | Scope | Core Stack |
 | :--- | :--- | :--- | :--- | :--- |
-| `01` | **Headless Core** | `FLAGSHIP ENGINE` | White-label retail & store management monorepo unifying hardware POS stations, cash drawer shift auditing, real-time inventory, regional logistics, and multi-channel commerce under 4-tier RBAC | `TypeScript 5.7`, `Turborepo`, `Next.js 15`, `Prisma 6`, `PostgreSQL`, `Tailwind CSS v4`, `Docker` |
+| `01` | [**Headless Core**](https://github.com/vanrcg/headless-core) | `FLAGSHIP ENGINE` | White-label retail & store management monorepo unifying hardware POS stations, cash drawer shift auditing, real-time inventory, regional logistics, and multi-channel commerce under 4-tier RBAC | `TypeScript 5.7`, `Turborepo`, `Next.js 15`, `Prisma 6`, `PostgreSQL`, `Tailwind CSS v4`, `Docker` |
 | `02` | [**E-Kiosk & Store Management**](https://kjestore-storefront-61c436d1e635.herokuapp.com/) | `BUILT ON HEADLESS CORE` | Production self-service kiosk and retail operations platform for King James Enterprises with real-time stock depletion, Philippine statutory tax engine (`BIR`, `RA 9994`, `RA 10754`), and PayMongo v1 webhooks | `Headless Core`, `TypeScript`, `React`, `Next.js`, `Node.js`, `PostgreSQL`, `PayMongo API`, `Heroku` |
 | `03` | [**mOrph**](https://morph.vanrcg.tech) | `EPHEMERAL UTILITY` | Zero-auth, privacy-first file conversion instrument (`morph.vanrcg.tech`) pairing a Next.js 15 frontend with a Python FastAPI conversion engine, Cloudflare R2 storage, and Upstash QStash 05:00 TTL erasure | `Next.js 15`, `TypeScript 5.8`, `FastAPI`, `Python`, `Cloudflare R2`, `Upstash QStash`, `Tailwind CSS v4`, `Vercel` |
-| `04` | **agyOrbit** | `CLI & TUI CONTROL DECK · v1.1.0` | Terminal-first Rust CLI & `ratatui` TUI control deck for Antigravity featuring a horizontal Git branch visualizer, Braille live agent activity graph, `.toml` parameter modules, non-destructive `~/.gemini` sync/rollback, and Windows release installer | `Rust`, `ratatui`, `crossterm`, `clap`, `Slint`, `PowerShell`, `Git` |
+| `04` | [**agyOrbit**](https://github.com/vanrcg/Orbit) | `CLI & TUI CONTROL DECK · v1.1.0` | Terminal-first Rust CLI & `ratatui` TUI control deck for Antigravity featuring a horizontal Git branch visualizer, Braille live agent activity graph, `.toml` parameter modules, non-destructive `~/.gemini` sync/rollback, and Windows release installer | `Rust`, `ratatui`, `crossterm`, `clap`, `Slint`, `PowerShell`, `Git` |
 | `05` | [**apOgee**](https://github.com/vanrcg/apOgee) | `TELEMETRY VISUALIZER · v1.0.0` | Native Windows forensic telemetry visualizer for Google Antigravity (`agy`) agents with an Obsidian-style physics constellation, diff/payload inspector, token & latency profiling, and always-on-top HUD pill | `Rust`, `Tauri`, `TypeScript`, `React`, `Vite` |
 
 <details>
@@ -35,7 +35,7 @@ BSIT student pairing Computer Systems Servicing expertise with LLM-accelerated d
 
 <br />
 
-- **`01` Headless Core (`FLAGSHIP ENGINE`)**
+- **`01` Headless Core (`FLAGSHIP ENGINE` · [Source](https://github.com/vanrcg/headless-core))**
   - **Monorepo Isolation**: Turborepo isolating `apps/storefront`, `apps/admin`, `packages/database`, and `packages/config`.
   - **Hardware POS & Ledger**: Shift open/close auditing, cash drawer accountability, atomic stock transactions, and BIR VAT financial reports.
   - **Security & Provisioning**: Deterministic 4-tier RBAC, rate-limiting security engine, and Docker Compose provisioning.
@@ -50,7 +50,7 @@ BSIT student pairing Computer Systems Servicing expertise with LLM-accelerated d
   - **Ephemeral Privacy**: Immediate source-file purge on completion with Upstash QStash enforcing a strict `05:00` TTL self-destruct countdown.
   - **Batch Pipeline**: Up to 10 files (`25 MB` each) bundled into ZIP archives on Cloudflare R2 with per-visitor rate limiting.
 
-- **`04` agyOrbit (`CLI & TUI CONTROL DECK · v1.1.0`)**
+- **`04` agyOrbit (`CLI & TUI CONTROL DECK · v1.1.0` · [Source](https://github.com/vanrcg/Orbit))**
   - **Workspace Architecture**: Shared `agyorbit-core` library powering the primary `agyorbit` CLI/`ratatui` TUI and optional `agyorbit-ui` Slint desktop companion.
   - **Horizontal Git Branch Visualizer (`agyorbit git`)**: Left-to-right topological swimlane DAG via `git` CLI with ref/worktree pills, live `/` filtering, and a split commit-diff inspector.
   - **Safe Rules Sync**: Managed-block writes (`<!-- agyorbit:start/end -->`) with automatic backups, 1-command rollback, and PowerShell Windows installer (`%LOCALAPPDATA%\agyOrbit` + User `PATH`).
