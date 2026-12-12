@@ -22,13 +22,64 @@ BSIT student pairing Computer Systems Servicing expertise with LLM-accelerated d
 
 ## 01 // Production Systems
 
-| # | System | Status | Scope | Core Stack |
-| :--- | :--- | :--- | :--- | :--- |
-| `01` | [**Headless Core**](https://github.com/vanrcg/headless-core) | `FLAGSHIP ENGINE` | White-label retail & store management monorepo unifying hardware POS stations, cash drawer shift auditing, real-time inventory, regional logistics, and multi-channel commerce under 4-tier RBAC | `TypeScript 5.7`, `Turborepo`, `Next.js 15`, `Prisma 6`, `PostgreSQL`, `Tailwind CSS v4`, `Docker` |
-| `02` | [**E-Kiosk & Store Management**](https://kjestore-storefront-61c436d1e635.herokuapp.com/) | `BUILT ON HEADLESS CORE` | Production self-service kiosk and retail operations platform for King James Enterprises with real-time stock depletion, Philippine statutory tax engine (`BIR`, `RA 9994`, `RA 10754`), and PayMongo v1 webhooks | `Headless Core`, `TypeScript`, `React`, `Next.js`, `Node.js`, `PostgreSQL`, `PayMongo API`, `Heroku` |
-| `03` | [**mOrph**](https://morph.vanrcg.tech) | `EPHEMERAL UTILITY` | Zero-auth, privacy-first file conversion instrument (`morph.vanrcg.tech`) pairing a Next.js 15 frontend with a Python FastAPI conversion engine, Cloudflare R2 storage, and Upstash QStash 05:00 TTL erasure | `Next.js 15`, `TypeScript 5.8`, `FastAPI`, `Python`, `Cloudflare R2`, `Upstash QStash`, `Tailwind CSS v4`, `Vercel` |
-| `04` | [**agyOrbit**](https://github.com/vanrcg/Orbit) | `CLI & TUI CONTROL DECK · v1.1.0` | Terminal-first Rust CLI & `ratatui` TUI control deck for Antigravity featuring a horizontal Git branch visualizer, Braille live agent activity graph, `.toml` parameter modules, non-destructive `~/.gemini` sync/rollback, and Windows release installer | `Rust`, `ratatui`, `crossterm`, `clap`, `Slint`, `PowerShell`, `Git` |
-| `05` | [**apOgee**](https://github.com/vanrcg/apOgee) | `TELEMETRY VISUALIZER · v1.0.0` | Native Windows forensic telemetry visualizer for Google Antigravity (`agy`) agents with an Obsidian-style physics constellation, diff/payload inspector, token & latency profiling, and always-on-top HUD pill | `Rust`, `Tauri`, `TypeScript`, `React`, `Vite` |
+### `01` · [Headless Core](https://github.com/vanrcg/headless-core) — `FLAGSHIP ENGINE`
+
+<a href="https://github.com/vanrcg/headless-core">
+  <img alt="Headless Core — Unified Retail, Point-of-Sale & Commerce Platform" src="./assets/projects/headless-core.svg" width="100%" />
+</a>
+
+White-label retail & store management monorepo unifying hardware POS stations, cash drawer shift auditing, real-time inventory, regional logistics, and multi-channel commerce under 4-tier RBAC.  
+`TypeScript 5.7` · `Turborepo` · `Next.js 15` · `Prisma 6` · `PostgreSQL` · `Tailwind CSS v4` · `Docker`
+
+<br />
+
+### `02` · [E-Kiosk & Store Management](https://kjestore-storefront-61c436d1e635.herokuapp.com/) — `BUILT ON HEADLESS CORE`
+
+<a href="https://kjestore-storefront-61c436d1e635.herokuapp.com/">
+  <img alt="King James Enterprises — Retail, POS & Store Management Platform" src="./assets/projects/kje-store.svg" width="100%" />
+</a>
+
+Production self-service kiosk and retail operations platform for King James Enterprises with real-time stock depletion, Philippine statutory tax engine (`BIR`, `RA 9994`, `RA 10754`), and PayMongo v1 webhooks.  
+`Headless Core` · `TypeScript` · `React` · `Next.js` · `Node.js` · `PostgreSQL` · `PayMongo API` · `Heroku`
+
+<br />
+
+### `03` · [mOrph](https://morph.vanrcg.tech) — `EPHEMERAL UTILITY`
+
+<a href="https://morph.vanrcg.tech">
+  <img alt="mOrph — Drop files. Pick a format. Gone in 5 minutes." src="./assets/projects/morph.svg" width="100%" />
+</a>
+
+Zero-auth, privacy-first file conversion instrument (`morph.vanrcg.tech`) pairing a Next.js 15 frontend with a Python FastAPI conversion engine, Cloudflare R2 storage, and Upstash QStash 05:00 TTL erasure.  
+`Next.js 15` · `TypeScript 5.8` · `FastAPI` · `Python` · `Cloudflare R2` · `Upstash QStash` · `Tailwind CSS v4` · `Vercel`
+
+<br />
+
+### `04` · [agyOrbit](https://github.com/vanrcg/Orbit) — `CLI & TUI CONTROL DECK · v1.1.0`
+
+<a href="https://github.com/vanrcg/Orbit">
+  <img alt="agyOrbit — Terminal-first CLI & TUI control deck for Antigravity" src="./assets/projects/agyorbit.svg" width="100%" />
+</a>
+
+Terminal-first Rust CLI & `ratatui` TUI control deck for Antigravity featuring a horizontal Git branch visualizer, Braille live agent activity graph, `.toml` parameter modules, non-destructive `~/.gemini` sync/rollback, and Windows release installer.  
+`Rust` · `ratatui` · `crossterm` · `clap` · `Slint` · `PowerShell` · `Git`
+
+<br />
+
+### `05` · [apOgee](https://github.com/vanrcg/apOgee) — `TELEMETRY VISUALIZER · v1.0.0`
+
+<a href="https://github.com/vanrcg/apOgee">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/apogee-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/apogee-light.svg" />
+    <img alt="// apOgee — Live telemetry & forensic visualizer for AGY agents" src="./assets/projects/apogee-dark.svg" width="100%" />
+  </picture>
+</a>
+
+Native Windows forensic telemetry visualizer for Google Antigravity (`agy`) agents with an Obsidian-style physics constellation, diff/payload inspector, token & latency profiling, and always-on-top HUD pill.  
+`Rust` · `Tauri` · `TypeScript` · `React` · `Vite`
+
+<br />
 
 <details>
 <summary><strong>Architecture Deep-Dives</strong> — click to inspect module boundaries & engineering highlights</summary>
